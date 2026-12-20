@@ -1,7 +1,7 @@
 let pageArray;
 let checkable;
 const pageIds = [
-				  [1, "./index.html"], 
+				  [1, "./"], 
 				  [2, "./2.html"],
 				  [3, "./3.html"],
 				  [4, "./4.html"],
