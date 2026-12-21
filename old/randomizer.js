@@ -1,18 +1,18 @@
 let pageArray;
 let checkable;
 const pageIds = [
-				  [1, "./index.html"], 
-				  [2, "./2.html"],
-				  [3, "./3.html"],
-				  [4, "./4.html"],
-				  [5, "./5.html"],
-				  [6, "./6.html"],
-				  [7, "./7.html"],
-				  [8, "./8.html"],
-				  [9, "./9.html"],
-				  [10, "./10.html"],
-				  [11, "./11.html"],
-				  [12, "./12.html"]
+				  [1, "/old/"], 
+				  [2, "/old/2/"],
+				  [3, "/old/3/"],
+				  [4, "/old/4/"],
+				  [5, "/old/5/"],
+				  [6, "/old/6/"],
+				  [7, "/old/7/"],
+				  [8, "/old/8/"],
+				  [9, "/old/9/"],
+				  [10, "/old/10/"],
+				  [11, "/old/11/"],
+				  [12, "/old/12/"]
 				];
 
 const indexFlipped = new Set([1, 2]);
