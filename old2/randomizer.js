@@ -1,13 +1,13 @@
 let pageArray;
 let checkable;
 const pageIds = [
-				  [1, "./index.html"], 
-				  [2, "./2.html"],
-				  [3, "./3.html"],
-				  [4, "./4.html"],
-				  [5, "./5.html"],
-				  [6, "./6.html"],
-                  [7, "./7.html"]
+				  [1, "/old2/"], 
+				  [2, "/old2/2/"],
+				  [3, "/old2/3/"],
+				  [4, "/old2/4/"],
+				  [5, "/old2/5/"],
+				  [6, "/old2/6/"],
+                  [7, "/old2/7/"]
 				];
 
 const pinkBackground = new Set([1, 6]);
